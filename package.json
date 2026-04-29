@@ -1,0 +1,9 @@
+{
+  "name": "@gutu-plugin/restaurant-delivery-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./framework/builtin-plugins/restaurant-delivery-core/src/host-plugin/index.ts"
+  }
+}
